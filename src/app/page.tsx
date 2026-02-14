@@ -15,6 +15,11 @@ type LoggedInUser = {
   role: UserRole;
 };
 
+type ChatHistoryItem = {
+  role: "user" | "ai";
+  content: string;
+};
+
 export default function ChatPage() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
@@ -30,7 +35,7 @@ export default function ChatPage() {
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages]);
+  }, [messages, isLoading]);
 
   const handleLogin = async () => {
     const userId = loginUserId.trim();
@@ -93,6 +98,13 @@ export default function ChatPage() {
     setIsLoading(true);
 
     try {
+      const history: ChatHistoryItem[] = [...messages, userMessage]
+        .slice(-20)
+        .map((msg) => ({
+          role: msg.role,
+          content: msg.content,
+        }));
+
       const response = await fetch("/api/agent-chat", {
         method: "POST",
         headers: {
@@ -100,6 +112,7 @@ export default function ChatPage() {
         },
         body: JSON.stringify({
           message: userMessage.content,
+          history,
           userRole: authUser?.role ?? "guest",
           userId: authUser?.userId ?? null,
         }),
@@ -175,6 +188,11 @@ export default function ChatPage() {
             {msg.content}
           </div>
         ))}
+        {isLoading && (
+          <div className="message-bubble ai-message" style={{ opacity: 0.7 }}>
+            ... answering your question
+          </div>
+        )}
         <div ref={messagesEndRef} />
       </div>
 
