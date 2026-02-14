@@ -1,0 +1,52 @@
+[
+  {
+    "section": "Corporate Overview",
+    "content": "Slnko Energy Private Limited, founded Nov 27, 2018, is a premier EPCM firm specializing in solar solutions. They are the first to introduce the EPCM model in India, delivering 13.5 GW globally.",
+    "category": "General"
+  },
+  {
+    "section": "Leadership",
+    "content": "Slnko is led by Directors Bibhuti Ranjan Dubey and Omprakash Dubey. The company is headquartered in Noida (Sector 6) and has a team of 350+ professionals.",
+    "category": "Team"
+  },
+  {
+    "section": "EPCM Model",
+    "content": "The EPCM model (Engineering, Procurement, Construction Management) streamlines sourcing via a 'Single Roof' platform. Slnko only charges clients, ensuring interest alignment with ROI.",
+    "category": "Business Model"
+  },
+  {
+    "section": "90-Day Challenge",
+    "content": "Slnko guarantees fully commissioned solar plants within 91 days. They also offer a 10-day feasibility check with a token money refund guarantee.",
+    "category": "Services"
+  },
+  {
+    "section": "PM-KUSUM Scheme",
+    "content": "Slnko is India's largest player in PM-KUSUM Components A & C, helping farmers set up solar plants on barren land for stable income.",
+    "category": "Government Schemes"
+  },
+  {
+    "section": "Technical Stack",
+    "content": "Slnko uses state-of-the-art tools like Protrac for site management, along with IoT and SCADA systems for real-time performance tracking.",
+    "category": "Technology"
+  },
+  {
+    "section": "Financials",
+    "content": "Slnko reported a revenue of ₹74.6 Cr for FY24 and has achieved a CAGR of over 3000%. It is a bootstrapped, private unlisted company.",
+    "category": "Finance"
+  },
+  
+  {
+    "section": "Feasibility & Onboarding",
+    "content": "To move from inquiry to execution, Slnko requires a 'Preliminary Scrutiny'. This involves a token amount of ₹10,000 for site assessment and document verification. If Slnko provides a 'NO' (not feasible) within 10 days, this token money is 100% refundable as per a legally backed written guarantee.",
+    "category": "Services",
+    "handoff_trigger": "feasibility_check",
+    "action_required": "redirect_to_accounts"
+  },
+  {
+    "section": "Payment Terms",
+    "content": "All initial token payments for feasibility must be processed via the Accounts Department. Agent 2 handles the generation of Virtual Account Numbers (VAN) for secure transactions.",
+    "category": "Finance",
+    "agent_bridge": "Agent 2"
+  }
+
+]

@@ -1,0 +1,31 @@
+{
+  "name": "langgraph-multi-agent-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "embed:policy": "node scripts/generate-policy-embeddings.mjs"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.58",
+    "@langchain/google-genai": "^0.2.16",
+    "@langchain/groq": "^1.1.0",
+    "@langchain/langgraph": "^0.2.73",
+    "@langchain/openai": "^1.2.7",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.15.0",
+    "next": "^14.2.26",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.8.2"
+  }
+}
